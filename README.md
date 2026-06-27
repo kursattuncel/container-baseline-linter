@@ -19,6 +19,7 @@ Many teams need security feedback in CI before container risks reach production.
 ## Quickstart
 
 ```bash
+python -m pip install -e .
 python -m unittest discover -s tests
 python -m container_baseline_linter examples/Dockerfile examples/pod.json
 ```
