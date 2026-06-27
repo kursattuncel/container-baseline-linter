@@ -1,0 +1,15 @@
+{
+  "apiVersion": "v1",
+  "kind": "Pod",
+  "spec": {
+    "hostNetwork": true,
+    "volumes": [{"name": "host", "hostPath": {"path": "/var/log"}}],
+    "containers": [
+      {
+        "name": "app",
+        "image": "example/app:1.0",
+        "securityContext": {"privileged": true, "runAsUser": 0}
+      }
+    ]
+  }
+}

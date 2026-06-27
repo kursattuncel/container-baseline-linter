@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "container-baseline-linter"
+version = "0.1.0"
+description = "Container Baseline Linter"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Yusuf Kursat Tuncel"}]
+keywords = ["cybersecurity", "security", "portfolio", "defensive-security"]
+
+[project.scripts]
+container-baseline-linter = "container_baseline_linter.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
